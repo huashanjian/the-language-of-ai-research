@@ -2,7 +2,7 @@
 
 **人工智能研究常用词汇英汉辨析指南**
 
-云舒 · 1.0 版 · 84 页
+[huashanjian](https://github.com/huashanjian) · 1.0 版 · 84 页
 
 [下载 PDF](https://github.com/huashanjian/the-language-of-ai-research/releases/download/v1.0/The-Language-of-AI-Research.pdf) · [在线阅读](./The-Language-of-AI-Research.pdf) · [提交勘误](https://github.com/huashanjian/the-language-of-ai-research/issues/new)
 
@@ -44,6 +44,6 @@
 
 ## 许可
 
-© 2026 云舒。本书原创内容及本页文字采用 [MIT + NO CLAUDE 许可协议（MITNC-1.0）](./LICENSE)。
+© 2026 huashanjian。本书原创内容及本页文字采用 [MIT + NO CLAUDE 许可协议（MITNC-1.0）](./LICENSE)。
 
 书中引用的文字和图表归原权利人所有。第 25 页图 8 引自 [Radford 等人的论文第 19 页图 17](https://arxiv.org/pdf/2103.00020v1#page=19)，第 28 页图 10 引自 [He 等人的论文第 1 页图 1](https://arxiv.org/pdf/1512.03385v1#page=1)。第三方图文及内嵌字体沿用各自的许可条款。
